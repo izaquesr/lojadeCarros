@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vértice Motors — Seminovos selecionados</title>
+  <meta name="description"
+    content="Seminovos revisados e com procedência. Veja o catálogo e fale direto com a loja pelo WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="fx.css">
+</head>
+
+<body>
+  <div id="pre"><b>V</b><i></i></div>
+  <div id="bar"></div>
+  <div id="glow"></div>
+
+  <header class="top" id="top">
+    <a class="logo" href="#top" aria-label="Vértice Motors">V<span>értice</span></a>
+    <nav><a href="#catalogo">Catálogo</a><a href="#loja">A loja</a><a href="#como">Como comprar</a><a
+        href="#contato">Contato</a></nav>
+  </header>
+
+  <section class="hero">
+    <div class="floor" aria-hidden="true"></div>
+    <div class="halo" aria-hidden="true"></div>
+    <canvas id="wheel" aria-hidden="true"></canvas>
+    <div class="hero-txt">
+      <p class="kicker rise" style="--d:.9s">Seminovos revisados · garantia de procedência</p>
+      <h1><span class="ln"><span style="--d:1s">O carro certo</span></span><span class="ln"><span style="--d:1.12s">não
+            se escolhe</span></span><span class="ln"><span style="--d:1.24s" class="neon">no impulso.</span></span></h1>
+      <p class="lead rise" style="--d:1.5s">Cada carro do nosso pátio passa por laudo cautelar e revisão completa. Gire
+        a roda, depois escolha o seu.</p>
+      <div class="rise" style="--d:1.7s"><a class="btn mag" href="#catalogo">Ver o catálogo</a></div>
+    </div>
+    <p class="drag-hint rise" style="--d:2.2s">arraste a roda</p>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div>
+      <span>Toyota</span><span>Honda</span><span>Jeep</span><span>BMW</span><span>Volkswagen</span><span>Audi</span><span>Mercedes</span><span>Ford</span><span>Chevrolet</span><span>Toyota</span><span>Honda</span><span>Jeep</span><span>BMW</span><span>Volkswagen</span><span>Audi</span><span>Mercedes</span><span>Ford</span><span>Chevrolet</span>
+    </div>
+  </div>
+
+  <section class="stats rv">
+    <div><b data-n="480" data-s="+">0</b><span>carros vendidos</span></div>
+    <div><b data-n="60">0</b><span>itens revisados</span></div>
+    <div><b data-n="98" data-s="%">0</b><span>clientes recomendam</span></div>
+    <div><b data-n="24" data-s="h">0</b><span>para avaliar sua troca</span></div>
+  </section>
+
+  <section class="catalogo" id="catalogo">
+    <div class="sec-head rv">
+      <h2>No pátio agora</h2>
+      <div class="chips" id="chips" role="group" aria-label="Filtrar por tipo"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="loja" id="loja">
+    <div class="loja-in rv">
+      <h2>Compra sem susto</h2>
+      <ul>
+        <li><b>Laudo cautelar</b> em todos os carros, mostrado antes da conversa de preço.</li>
+        <li><b>Revisão de 60 itens</b> feita na nossa oficina.</li>
+        <li><b>Financiamos e aceitamos seu carro</b> na troca. Avaliação no mesmo dia.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="como" id="como">
+    <h2 class="rv">Do clique às chaves</h2>
+    <ol>
+      <li class="rv"><i>1</i>
+        <h3>Escolha</h3>
+        <p>Abra o carro, veja os dados e peça informações.</p>
+      </li>
+      <li class="rv"><i>2</i>
+        <h3>Converse</h3>
+        <p>A loja responde no WhatsApp com laudo, fotos e vídeo.</p>
+      </li>
+      <li class="rv"><i>3</i>
+        <h3>Leve</h3>
+        <p>Test drive, financiamento e documentação no mesmo dia.</p>
+      </li>
+    </ol>
+  </section>
+
+  <footer id="contato">
+    <p class="logo">V<span>értice</span> Motors</p>
+    <p>Av. Exemplo, 1000 · Seg a Sáb, 9h às 18h</p>
+  </footer>
+
+  <div class="float">
+    <a id="fIg" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="5" />
+        <circle cx="12" cy="12" r="4" />
+        <circle cx="17.2" cy="6.8" r=".6" />
+      </svg></a>
+    <a id="fWa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24">
+        <path d="M4 20l1.2-4.2A8 8 0 1 1 8.3 19z" />
+        <path d="M9 8.5c0 3 3 6 6.5 6.5l1-1.5-2-1-1 .7c-1-.4-2-1.4-2.4-2.4l.7-1-1-2z" />
+      </svg></a>
+  </div>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="sheet" id="sheet"></div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="cars.js"></script>
+  <script src="wheel.js"></script>
+  <script src="app.js"></script>
+  <script src="fx.js"></script>
+</body>
+
+</html>
